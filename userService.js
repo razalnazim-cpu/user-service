@@ -1,5 +1,7 @@
 function getUser(id) {
-    return { id, name: "other developer changed or updated user name" };
+
+    return { id, name: "Updated User(other developer also combined)" };
+
 }
 function addUser(name) {
     return { id: Date.now(), name };
