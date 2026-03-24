@@ -3,7 +3,7 @@ function getUser(id) {
     return { id, name: "Updated User(other developer also combined)" };
 
 }
-function addUser(name) {
+function createUser(name) {
     return { id: Date.now(), name };
 }
-module.exports = { getUser,addUser };
+module.exports = { getUser, createUser };

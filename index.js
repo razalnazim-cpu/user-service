@@ -1,4 +1,4 @@
 
-const {addUser}=require('./userService')
+const {createUser}=require('./userService')
 
-console.log(addUser("Jane Doe"));
+console.log(createUser("Jane Doe"));
