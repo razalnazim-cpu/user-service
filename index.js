@@ -1,3 +1,4 @@
-const { getUser } = require("./userService");
 
-console.log(getUser(1));
+const {addUser}=require('./userService')
+
+console.log(addUser("Jane Doe"));
